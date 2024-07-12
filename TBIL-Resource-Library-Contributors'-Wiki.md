@@ -1,5 +1,3 @@
-## TBIL Resource Library
-
 Welcome to the Wiki for guidance on contributing to the TBIL Resource Library! 
 
 - Before proposing a contribution, please review the [[Style Guide|Style Guide]] so you can ensure your contributions follow the guidance therein.
