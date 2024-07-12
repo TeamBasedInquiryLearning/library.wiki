@@ -1,8 +1,7 @@
-
-1. **Create a new branch**. The branch name will be displayed in the bottom toolbar, just to the right of the blue Codespaces box.  If you haven't done anything, it should say 'main'. 
+0. **Pull in the latest version of the main branch**.  The branch name will be displayed in the left side of the bottom toolbar, just to the right of the blue Codespaces box.  If you haven't done anything, it should say 'main'. If necessary, change back to the main branch (click on the branch name, then select "main" from the list), then press the sync icon (the two arrows forming a circle right next to the branch name in the bottom toolbar) to pull in the latest changes from the Github repo.
 <img width="75%" alt="Screenshot 2023-09-21 at 9 27 53 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/d178ec4f-39a2-4c9c-8b98-ae8964bd51e8">
 
-Click on that, select "Create new branch".
+1. **Create a new branch**. Click on the branch name (if you did step 0, it will be "main") and select "Create new branch".
 <img width="75%" alt="Screenshot 2023-09-21 at 9 30 10 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/e93b88da-f68f-459d-9ad6-a3ac6e1aab71">
 
 Then type in a name of your new branch. Ideally this describes the changes you will make, but is ultimately not super important.
