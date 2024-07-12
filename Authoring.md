@@ -16,7 +16,7 @@ the PreTeXt authoring toolkit described
 - Crash course video tutorial (recorded Oct 10): https://youtu.be/dPFCF8GL1aE
 
 ## General Workflow
-0. **Fetch (or sync) the main branch**.
+0. **Pull (or sync) the main branch**.
 1. **Create a new branch**. 
 2. **Make your changes**. Be sure to preview the output.
 3. **Commit and push your changes**. 
