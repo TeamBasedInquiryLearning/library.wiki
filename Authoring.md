@@ -16,9 +16,10 @@ the PreTeXt authoring toolkit described
 - Crash course video tutorial (recorded Oct 10): https://youtu.be/dPFCF8GL1aE
 
 ## General Workflow
+0. **Fetch (or sync) the main branch**.
 1. **Create a new branch**. 
 2. **Make your changes**. Be sure to preview the output.
-3. **Commit and pushyour changes**. 
+3. **Commit and push your changes**. 
 
 Note: if you receive the error message `Can't push refs to remote. Try running "Pull" first to integrate your changes.`, you forgot to create a new branch. See [below](https://github.com/TeamBasedInquiryLearning/wiki/wiki#how-to-fix-branch-issues) about fixing branch issues.
 
