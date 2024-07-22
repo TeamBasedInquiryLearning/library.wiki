@@ -1,15 +1,24 @@
-0. **Pull in the latest version of the main branch**.  The branch name will be displayed in the left side of the bottom toolbar, just to the right of the blue Codespaces box.  If you haven't done anything, it should say 'main'. If necessary, change back to the main branch (click on the branch name, then select "main" from the list), then press the sync icon (the two arrows forming a circle right next to the branch name in the bottom toolbar) to pull in the latest changes from the Github repo.
+## Pull in the latest version of the main branch
+
+The branch name will be displayed in the left side of the bottom toolbar, just to the right of the blue Codespaces box.  If you haven't done anything, it should say 'main'. If necessary, change back to the main branch (click on the branch name, then select "main" from the list), then press the sync icon (the two arrows forming a circle right next to the branch name in the bottom toolbar) to pull in the latest changes from the Github repo.
 <img width="75%" alt="Screenshot 2023-09-21 at 9 27 53 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/d178ec4f-39a2-4c9c-8b98-ae8964bd51e8">
 
-1. **Create a new branch**. Click on the branch name (if you did step 0, it will be "main") and select "Create new branch".
+## Create a new branch
+
+Click on the branch name (if you did step 0, it will be "main") and select "Create new branch".
 <img width="75%" alt="Screenshot 2023-09-21 at 9 30 10 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/e93b88da-f68f-459d-9ad6-a3ac6e1aab71">
 
 Then type in a name of your new branch. Ideally this describes the changes you will make, but is ultimately not super important.
 
 <img width="75%" alt="Screenshot 2023-09-21 at 9 30 35 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/5378eb19-6c62-466e-a132-eef923eb72a8">
 
-2. **Make your changes**. Be sure to preview the output.
-3. **Commit your changes**. On the left, select the source control tab (fourth icon from top)--it should have a little blue circle with a number in it (the number of files you changed).  
+## Make your changes
+
+Be sure to preview the output.
+
+## Commit your changes
+
+On the left, select the source control tab (fourth icon from top)--it should have a little blue circle with a number in it (the number of files you changed).  
 <img width="75%" alt="Screenshot 2023-09-21 at 9 45 26 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/8596191a-cf7f-4fb4-9a05-dee84c9e1243">
 
 To the right of where it says 'Changes', if you hover a + will appear--click this to stage all of your changes. 
@@ -19,7 +28,9 @@ Type a commit message into the box, and then select 'Commit and Sync' from the b
 
 Note: if you receive the error message `Can't push refs to remote. Try running "Pull" first to integrate your changes.`, you forgot to create a new branch. See [How to fix Branch Issues](https://github.com/TeamBasedInquiryLearning/wiki/wiki/Home/_edit#how-to-fix-branch-issues).
 
-4. **Create a pull request**. You should get a popup in the bottom right prompting you to 'Create a Pull Request'.  Do this.  
+## Create a pull request
+
+You should get a popup in the bottom right prompting you to 'Create a Pull Request'.  Do this.  
 <img width="75%" alt="Screenshot 2023-09-21 at 9 49 31 AM" src="https://github.com/TeamBasedInquiryLearning/wiki/assets/30658947/aa70e469-fc53-468b-a5ff-1f8d0d63cca8">
 
 You should type in a description of your changes.  To the right of where it says 'Create', click the second icon (from the left) to add a reviewer.  If you know this is done and ready for review, hit 'Create', otherwise you can 'Create draft', and continue working and send it for review later.  
