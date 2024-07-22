@@ -1,4 +1,4 @@
-Small fixes to text, e.g. to fix a typo, can be quickly made within the web browser using the steps below.  We suggest to use the [full authoring via Codespaces](https://github.com/TeamBasedInquiryLearning/library/wiki/Detailed-Authoring-Instructions-Using-Codespaces) if you are changing anything more significant, so that you can preview your edits.
+Small fixes to text, e.g. to fix a typo, can be quickly made within the web browser using the steps below.  We suggest to use the [full authoring via Codespaces](GitHub-Codespaces-for-Authors) if you are changing anything more significant, so that you can preview your edits.
 
 1. From the main repository page, select the directory for the book you are fixing the typo in.
 2. Navigate down the file structure to the source file.  First click on `source`, then the relevant module (), then the section.
