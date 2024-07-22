@@ -3,7 +3,7 @@
 The project is set up to use [GitHub Codespaces](https://github.com/features/codespaces)
 to supporting authoring within the web browser, or a locally installed VS Code application.
 
-TIP: Use Chrome.
+TIP: Use Chrome, Firefox, or Edge.
 
 Our codespace is set up to allow the authoring of our web and print targets using
 the PreTeXt authoring toolkit described
@@ -38,22 +38,9 @@ python scripts/bank/build.py
 
 ## Deploying to the public
 
-These steps should be followed from the `main` branch only to ensure
-only the accepted changes to the book are deployed to the public.
+All changes merged into the main branch are automatically built and deployed to the
+public at <https://tbil.org> as the "Preview Edition".
 
-1. `build web` target using PreTeXt
-2. `build print` target using PreTeXt 
-2. `build slides` target using PreTeXt 
-2. `build worksheet` target using PreTeXt
-4. Build bank using `python scripts/bank/build.py`
-    - One liner: `pretext build web && pretext build print && pretext build slides && pretext build worksheet && python scripts/bank/build.py`
-5. `deploy` using PreTeXt
-    - `pretext deploy --preview` can be used to stage what deployment will look like in `output/stage` and open a preview browser
-
-Alternatively, all (non Checkit) pretext targets can be built using
-```
-for TARGET in $(xpath -q -e '//target[not(@name="checkit")]/@name' project.ptx | sed 's/name="//' | sed 's/"//'); do pretext build $TARGET; done
-```
 ## How to fix branch issues
 
 If you accidentally make updates to the `main` branch, after pushing you will get the error message
