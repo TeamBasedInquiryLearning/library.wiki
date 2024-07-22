@@ -1,3 +1,7 @@
+To use GitHub to contribute to this project, first log into your account or [create a free account](https://github.com/signup).
+
+---
+
 The [main page of the repository](https://github.com/TeamBasedInquiryLearning/library) is the same as the 'Code' tab at the top.  You can navigate the file structure of the repository from this page if you need to look at the source code.
 
 ![image](https://github.com/user-attachments/assets/42a8fa84-c4d7-4465-8ab1-572474ab5976)
