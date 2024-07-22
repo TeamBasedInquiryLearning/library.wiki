@@ -2,13 +2,18 @@ The [main page of the repository](https://github.com/TeamBasedInquiryLearning/li
 
 ![image](https://github.com/user-attachments/assets/42a8fa84-c4d7-4465-8ab1-572474ab5976)
 
-The next tab over is [Issues](https://github.com/TeamBasedInquiryLearning/library/issues).
+The next tab over is [Issues](https://github.com/TeamBasedInquiryLearning/library/issues).  Note how the issues have different tags.  The numbers on the right indicate how many comments have been made on that issue.
 
 ![image](https://github.com/user-attachments/assets/e77de520-b73c-4614-af8a-12721fd6638a)
 
 To create a new issue, hit the green "New Issue" button in the top right. Enter a title, and describe the issue.  If you know who should implement this, you can assign it to them on the right.  You can also add appropriate labels; at a minimum, please add the label for the appropriate book.  Then hit the green "Submit new issue" button.
 
 ![image](https://github.com/user-attachments/assets/f297ac40-fbe5-4ed9-a207-9a28e21cc93d)
+
+Once an issue is created, you can add comments to discuss the issue.  You'll also see references to other activity on Github, for example if a commit or pull request is made that addresses the issue.
+
+![image](https://github.com/user-attachments/assets/25b58e33-92a5-40f5-aabb-5502d5c3841a)
+
 
 The [discussion page](https://github.com/TeamBasedInquiryLearning/library/discussions) is a forum-like (or bulletin board-like) environment which is geared towards discussing potential directions, whereas issues are for specific suggestions or corrections.  If you are unsure if something is a discussion or issue, note that it is possible to turn discussions into issues and vice versa, so just pick one to start.
 
