@@ -1,1 +1,1 @@
-Todo
+The [main page of the repository](https://github.com/TeamBasedInquiryLearning/library) is the same as the 'Code' tab at the top.  
