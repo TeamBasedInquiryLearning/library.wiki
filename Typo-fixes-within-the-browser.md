@@ -34,3 +34,4 @@ As an example, an issue was created that pointed out a typo of a single characte
 
 ![image](https://github.com/user-attachments/assets/7e84d815-e04b-4d8e-adc2-193aab8885be)
 
+8. That's it! Now a maintainer will review and merge your fix into the book.  If they have questions or comments on your contribution, they will be left on the pull request and you should receive an email notification from Github.
