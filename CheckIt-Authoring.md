@@ -5,27 +5,19 @@ TBIL projects), please use the CheckIt wiki:
 
 https://github.com/StevenClontz/checkit/wiki/
 
-## Workflows to edit CheckIt in Codespaces
+## Workflow to author CheckIt in our Codespace
 
-### Option A
-
-- PRO: spins up an actual CheckIt viewer
-- CON: very slow when images are involved
-
-When authoring a CheckIt outcome, run the following line in a Terminal
-to spin up a fresh preivew or a specific outcome:
+Paste and run the below line in a terminal to see your options:
 
 ```
-python scripts/bank/preview_outcome.py
+python scripts/preview_outcome.py -h
 ```
 
-(When prompted, enter the slug for the outcome you wish to preview.)
+For example, if you're editing the `AD3` outcome of the `calculus` book,
+you'd run
 
-### Option B
+```
+python scripts/preview_outcome.py calculus AD3
+```
 
-- PRO: Reasonable-ish speed for authoring/previewing images
-- CON: Lots of work and extra steps to get to that point
-
-Set up JupyterLab to run the CheckIt Dashboard in your browser.
-
-TODO
+to spin up a version of CheckIt that previews the latest edits to AD3.
