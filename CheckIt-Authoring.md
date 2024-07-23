@@ -21,3 +21,5 @@ python scripts/preview_outcome.py calculus AD3
 ```
 
 to spin up a version of CheckIt that previews the latest edits to AD3.
+A green button should appear in the lower-right of your screen to open
+the preview in a new tab.
