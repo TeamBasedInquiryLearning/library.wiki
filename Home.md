@@ -6,4 +6,4 @@ Welcome to the Wiki for guidance on contributing to the TBIL Resource Library!
 - We also have [[full authoring instructions|Authoring]] available.
 
 
-Contributors should note the [license terms](https://github.com/TeamBasedInquiryLearning/library/blob/main/LICENSE.md) of the TBIL Resource Library, which ensures that we have the right to use your contributions as part of our free and open-source resource library.
+Contributors should note the [license](https://github.com/TeamBasedInquiryLearning/library/blob/main/LICENSE.md) and [contributing terms](https://github.com/TeamBasedInquiryLearning/library/blob/main/CONTRIBUTING.md) of the TBIL Resource Library, which ensures that we have the right to use your contributions as part of our free and open-source resource library.
