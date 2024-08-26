@@ -35,6 +35,6 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 * For numbers with four or more digits, use `{,}` to obtain comma separators without unneeded whitespace: e.g. $1{,}000$ rather than $1,000$.
 * We generally prefer to use `\dfrac` rather than `\frac`, except possibly when doing a complex fraction like $\frac{1}{x+\frac{1}{x}}$
 
-## SageMath Code
+# SageMath Code
 
 - Wherever possible, use syntax that parses as valid Python, to be kind to Python syntax highlighters. E.g. use `[1,2,3,4,5]` in place of `[1..5]`.
