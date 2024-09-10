@@ -5,3 +5,5 @@
 - On your custom branch, open a Codespace.
 
 - Under `Source Control` use the `...` menu to choose `Branch > Merge`, then select `origin/main`.
+
+<img width="922" alt="Image20240910124629" src="https://github.com/user-attachments/assets/07638b4f-361f-4ade-ba4a-1bbc959c682b">
