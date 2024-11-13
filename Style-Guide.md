@@ -33,7 +33,7 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 
 # Math typesetting
 * For numbers with four or more digits, use `{,}` to obtain comma separators without unneeded whitespace: e.g. $1{,}000$ rather than $1,000$.
-* We generally prefer to use `\dfrac` rather than `\frac`, except possibly when doing a complex fraction like $\frac{1}{x+\frac{1}{x}}$
+* We generally prefer to use `\dfrac` rather than `\frac`, except possibly when doing a complex fraction like $\frac{1}{x+\frac{1}{x}}$, or when the fraction is in a subscript or superscript such as $7^{\frac{1}{2}}$
 
 # SageMath Code
 
