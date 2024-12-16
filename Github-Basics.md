@@ -33,3 +33,7 @@ The [discussion page](https://github.com/TeamBasedInquiryLearning/library/discus
 Finally, the last important page for most contributors is the [Wiki page](https://github.com/TeamBasedInquiryLearning/library/wiki)--that's what you are reading right now!
 
 ![image](https://github.com/user-attachments/assets/6b0c194b-9a87-45a0-b703-810a4c3f7e07)
+
+## Learn More
+
+<https://g4m.code4math.org/g4m.html>
