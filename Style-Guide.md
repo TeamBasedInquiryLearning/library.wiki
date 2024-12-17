@@ -11,8 +11,10 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 
 ```xml
 <commentary component="instructor">
-  <title>Instructor Note</title>
-  <p>Your note goes here.</p>
+<paragraphs>
+   <title>Instructor Note</title>
+   <p> Using format rat aligns the columns nicely and actually converts decimals to fractions, when applicable.</p>
+</paragraphs>
 </commentary>
 ```
 
