@@ -3,8 +3,8 @@ Authors can use the custom `TBIL` SageMath module in either SagePlots:
 ```xml
 <image>
   <sageplot>
-    <xi:include parse="text" href="../../../common/sagemath/library.sage"/>
-    # code goes here
+<xi:include parse="text" href="../../../common/sagemath/library.sage"/>
+# code goes here, fully flush left (the above line needs to also be fully flushed left)
   </sageplot>
 </image>
 ```
