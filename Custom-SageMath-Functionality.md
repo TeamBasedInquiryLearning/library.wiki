@@ -34,7 +34,15 @@ TBIL.plot_angle(
 )
 ```
 
-## `plot_angle`
+`plot_angle()` is a function useful for plotting diagrams showing angles around the unit circle.  It takes one mandatory argument, the angle, and other arguments can be set to True to provide various decorations.
+
+```
+TBIL.plot_angle(pi/3,show_unit_circle=True)
+```
+![image](https://github.com/user-attachments/assets/ba8f24c4-bc9f-42e9-b6df-f9ba6220f410)
+
+
+## `numberline_plot`
 
 ```python
 TBIL.numberline_plot(
