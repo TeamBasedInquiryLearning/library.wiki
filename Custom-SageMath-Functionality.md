@@ -70,14 +70,15 @@ TBIL.inequality_plot(
     scale=10
 )
 ```
-Generates decorations for a `numberline_plot` to represent inequalities.  To have endpoints at infinity, you can omit the `start` or `end` parameters.  The `scale` parameter should match the `radius` of a numberline_plot; both default to 10.
+Generates decorations for a `numberline_plot` to represent inequalities.  To have endpoints at infinity, you can omit the `start` or `end` parameters.  The `scale` parameter should match the `radius` of a numberline_plot; both default to 10.  You can add multiple of these to a plot if you need several intervals.
 
 ```
-p=TBIL.numberline_plot(radius=15)    
+p=TBIL.numberline_plot(radius=15)
+p+=TBIL.inequality_plot(start=-10,strict_start=True,end=-6,strict_end=False,label_endpoints=False,scale=15)    
 p+=TBIL.inequality_plot(start=8,strict_start=False,label_endpoints=False,scale=15)
 p.axes(False)
 ```
-![image](https://github.com/user-attachments/assets/75b6021d-c408-4080-91bd-42b2d74b7d46)
+![image](https://github.com/user-attachments/assets/2b307a1a-cfbc-4f09-9977-23e0fa0b6f14)
 
 
 
@@ -92,6 +93,8 @@ TBIL.intervals_from_inequality(
 )
 ```
 
+This is a helper function, primarily used in Checkit, to generate a list of intervals where an inequality is true.  The returned list of strings is suitably formatted to use with `TBIL.numberline_from_intervals()`.  You should supply a list of `partition_points`, between which it is assumed that the truth value of the inequality is constant between.  If the inequality is undefined at any point, those should be supplied as well.  The function determines if an inequality is true on an interval by evaluating at the points in `checkpoints`; if these are not supplied, these are either the midpoint (of a finite interval) or for infinite intervals one more or less than the finite endpoint.
+
 ## `numberline_from_intervals`
 
 ```python
@@ -99,6 +102,13 @@ TBIL.numberline_from_intervals(
   intervals
 )
 ```
+
+This can be combined with `intervals_from_inequality()` to generate a numberline plot of where the inequality is true.
+```
+TBIL.numberline_from_intervals(TBIL.intervals_from_inequality(x^2-4*x-5>0,partition_points=[-1,5]))
+```
+![image](https://github.com/user-attachments/assets/c5d7e0c5-497e-4371-b2ec-71665f4aa5fa)
+
 
 ## `small_rationals`
 
