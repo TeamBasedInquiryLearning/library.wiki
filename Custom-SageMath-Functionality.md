@@ -134,6 +134,8 @@ TBIL.small_irrationals(
     length=1,
     full_list=False
 )
+'''Generates a list or dictionary of uniqe irrational numbers of the form (a+sqrt(b))/c. 
+For a dictionary, keys are tuples of rationals and their conjugate, and values are the denominators.'''
 ```
 
 ## `small_complex`
