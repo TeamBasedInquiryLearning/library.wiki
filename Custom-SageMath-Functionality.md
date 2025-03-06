@@ -51,6 +51,13 @@ TBIL.numberline_plot(
 )
 ```
 
+Generates a numberline. You can specify the center as well as the radius.
+```
+TBIL.numberline_plot(center=5,radius=15)
+```
+![image](https://github.com/user-attachments/assets/b675e316-0817-4f2f-b03a-cbd27d43c627)
+
+
 ## `inequality_plot`
 
 ```python
@@ -63,6 +70,16 @@ TBIL.inequality_plot(
     scale=10
 )
 ```
+Generates decorations for a `numberline_plot` to represent inequalities.  To have endpoints at infinity, you can omit the `start` or `end` parameters.  The `scale` parameter should match the `radius` of a numberline_plot; both default to 10.
+
+```
+p=TBIL.numberline_plot(radius=15)    
+p+=TBIL.inequality_plot(start=8,strict_start=False,label_endpoints=False,scale=15)
+p.axes(False)
+```
+![image](https://github.com/user-attachments/assets/75b6021d-c408-4080-91bd-42b2d74b7d46)
+
+
 
 ## `intervals_from_inequality`
 
