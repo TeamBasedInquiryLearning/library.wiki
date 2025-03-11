@@ -25,12 +25,17 @@ for the most up-to-date versions.)
 
 ```python
 TBIL.plot_angle(
-    angle, # in radians, multiply degrees by pi/180
+    angle, # in radians
     reference_angle=0,
     show_axes=True,
     show_unit_circle=False,
     show_unit_point=False,
-    show_angle_value=False
+    label_unit_point=False,
+    show_angle_value=False,
+    show_reference_angle_value=False,
+    show_triangle=False,
+    triangle_labels=False,
+    degree_labels=False,
 )
 ```
 
@@ -40,6 +45,23 @@ TBIL.plot_angle(
 TBIL.plot_angle(pi/3,show_unit_circle=True)
 ```
 ![image](https://github.com/user-attachments/assets/ba8f24c4-bc9f-42e9-b6df-f9ba6220f410)
+
+
+
+|Argument|Default Value|Description|
+|---|---|---|
+|`angle`|N/A|Angle to plot, in radians|
+|`reference_angle`|0|Offset angle|
+|`show_axes`|`True`| Controls whether $x$ and $y$ axes are shown|
+|`show_unit_circle`|`False`| Controls whether unit circle is shown|
+|`show_unit_point`|`False`| Controls whether a point is drawn on the unit circle  at the end of the ray|
+|`label_unit_point`|`False`| Controls whether the unit point is labeled.  If set to `True`, will compute the $x$- and $y$-coordinates and display them.  If set to a tuple of length 2, will display the tuple elements as the $x$- and $y$-coordinates.|
+|`show_angle_value`|`False`| Controls whether the given angle is labeled with its measure |
+|`show_reference_angle_value`|`False`|Controls whether the supplied offset angle is labeled with its measure|
+|`show_triangle`|`False`| Controls whether a right triangle is drawn|
+|`triangle_labels`|`False`| Controls the appearance of labels of the lengths of the legs of the right triangle.  If set to `True`, will compute the lengths and display them.  If set to a tuple of length 2, will display the tuple elements as the labels of the horizontal and vertical legs, respectively.
+|`degree_labels`|`False`| If set to `True` will display the angle measures in degrees. Note the supplied angle should still be in radians.|
+
 
 
 ## `numberline_plot`
