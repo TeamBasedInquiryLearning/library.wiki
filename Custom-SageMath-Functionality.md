@@ -21,6 +21,8 @@ See below for various options, along with their defaults if not provided.
 <https://github.com/TeamBasedInquiryLearning/library/blob/main/source/common/sagemath/library.sage>
 for the most up-to-date versions.)
 
+# Functions
+
 ## `plot_angle`
 
 ```python
@@ -161,12 +163,41 @@ For a dictionary, keys are tuples of rationals and their conjugate, and values a
 ```
 
 ## `small_complex`
+```python
+TBIL.small_complex(
+    real_part=range(-5,6), 
+    imaginary_part=[i for i in range(-5,6) if i != 0],length=1
+)
+'''Generates a list of unique 2-tuples of conjugate pairs of complex (not real) numbers of the form a+bi.'''
+```
 
 ## `line_from_points`
+```python
+TBIL.line_from_points(point1,point2)
+'''Returns the equation of a line through the two given points'''
+```
+
 
 ## `line_from_point_slope`
+```python
+TBIL.line_from_points(point,slope)
+'''Returns the equation of a line from a point and a slope'''
+```
 
 ## `config_matrix_typesetting`
+```python
+TBIL.config_matrix_typesetting()
+```
+This globally sets matrices to display with bracket delimiters and centered columns.
+
+## `choices_from_list`
+```python
+TBIL.choices_from_list(lst)
+"""Given a list, return a list of choices in a canonical way, in a random order.
+The first item of the list is the "correct" choice."""
+```
+
+# Classes
 
 ## `RowOp`
 
@@ -184,4 +215,4 @@ For a dictionary, keys are tuples of rationals and their conjugate, and values a
 
 ## `VectorEquation`
 
-## `choices_from_list`
+
