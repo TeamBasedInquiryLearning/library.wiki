@@ -64,6 +64,23 @@ TBIL.plot_angle(pi/3,show_unit_circle=True)
 |`triangle_labels`|`False`| Controls the appearance of labels of the lengths of the legs of the right triangle.  If set to `True`, will compute the lengths and display them.  If set to a tuple of length 2, will display the tuple elements as the labels of the horizontal and vertical legs, respectively.
 |`degree_labels`|`False`| If set to `True` will display the angle measures in degrees. Note the supplied angle should still be in radians.|
 
+## `trig_plot`
+```python
+TBIL.trig_plot(f,(xmin,xmax),ticks=pi/4)
+```
+
+Generates a plot with x-axis labels at rational multiples of $\pi$, with nice typesetting.  Default is to have ticks set at integer multiples of $\frac{\pi}{4}$, but this can be controlled by the `ticks` argument.
+
+`TBIL.trig_plot(sin(x),(-2*pi,2*pi),ticks=pi/2)`
+
+![image](https://github.com/user-attachments/assets/82cfa534-f92b-4d23-b5b7-7cda5e33dc20)
+
+Further customizations can be passed, which are passed along to the [underlying sage `plot` method](https://doc.sagemath.org/html/en/reference/plotting/sage/plot/plot.html#sage.plot.plot.plot).
+
+`TBIL.trig_plot(sin(x),(0,2*pi),color="green",thickness=3,linestyle="dashed")`
+
+![image](https://github.com/user-attachments/assets/3c658c8a-63bd-48c3-8718-c1471335e779)
+
 
 
 ## `numberline_plot`
