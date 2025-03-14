@@ -150,6 +150,13 @@ TBIL.numberline_from_intervals(TBIL.intervals_from_inequality(x^2-4*x-5>0,partit
 ```
 ![image](https://github.com/user-attachments/assets/c5d7e0c5-497e-4371-b2ec-71665f4aa5fa)
 
+You can also manually pass it a list of some Latex formatted strings.  Remember to either escape backslashes or use a raw string (prefix with 'r').  This doesn't currently have good error handling for improperly formatted strings.
+
+`p=TBIL.numberline_from_intervals([r"(-\infty,-4)","[3,5)"])`
+
+![image](https://github.com/user-attachments/assets/7d8dfb40-25db-4642-889f-f5cdbe7505a1)
+
+
 
 ## `small_rationals`
 
