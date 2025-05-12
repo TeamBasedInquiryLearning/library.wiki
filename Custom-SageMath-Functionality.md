@@ -58,7 +58,7 @@ TBIL.plot_angle(pi/3,show_unit_circle=True)
 |`show_unit_circle`|`False`| Controls whether unit circle is shown|
 |`show_unit_point`|`False`| Controls whether a point is drawn on the unit circle  at the end of the ray|
 |`label_unit_point`|`False`| Controls whether the unit point is labeled.  If set to `True`, will compute the $x$- and $y$-coordinates and display them.  If set to a tuple of length 2, will display the tuple elements as the $x$- and $y$-coordinates.|
-|`show_angle_value`|`False`| Controls whether the given angle is labeled with its measure |
+|`show_angle_value`|`False`| Controls whether the given angle is labeled.  If a string is passed, that string will be used as the label.  If any other true value is passed, the angle measure will be used, displayed in radians (unless `degree_labels` is set to `True`) |
 |`show_reference_angle_value`|`False`|Controls whether the supplied offset angle is labeled with its measure|
 |`show_triangle`|`False`| Controls whether a right triangle is drawn|
 |`triangle_labels`|`False`| Controls the appearance of labels of the lengths of the legs of the right triangle.  If set to `True`, will compute the lengths and display them.  If set to a tuple of length 2, will display the tuple elements as the labels of the horizontal and vertical legs, respectively.
