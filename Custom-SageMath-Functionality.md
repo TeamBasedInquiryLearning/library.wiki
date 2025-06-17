@@ -23,6 +23,19 @@ for the most up-to-date versions.)
 
 # Functions
 
+## `special_angles`
+
+```python
+TBIL.special_angles(
+    n=0,
+    min=0,
+    max=2*pi,
+    include_min=True,
+    include_max=False,
+    list=False)
+```
+Generates a list of `n` random special angles (i.e. multiples of $\dfrac{\pi}{4}$ and $\dfrac{\pi}{6}$) from the interval [`min`,`max`).  If `list` is True, it instead returns the full list of special angles in the provided range.
+
 ## `plot_angle`
 
 ```python
@@ -88,8 +101,8 @@ TBIL.typeset_angle(
     latex_delimiters=False
 )
 ```
-Returns a LaTeX formatted string that typesets rational expressions $\dfrac{3\pi}{2}$, rather than $\frac{3}{2}\pi$ as Sage produces. 
- Expressions that are not fractions are not altered.  For convenience, set `latex_delimeters=True` to have the string begin and end with `$`.
+Returns a LaTeX formatted string that typesets rational expressions $\dfrac{3\pi}{2}$, rather than $\frac{3}{2}\pi$ as Sage produces. Despite the name, this is also handy for expressions like $\dfrac{\sqrt{3}}{2}$ that Sage likes to typeset as $\frac{1}{2}\sqrt{3}$. 
+ Expressions that are not fractions are not altered.  For convenience, set `latex_delimiters=True` to have the string begin and end with `$`.
 
 ## `numberline_plot`
 
