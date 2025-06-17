@@ -1,4 +1,4 @@
-Authors can use the custom `TBIL` SageMath module in either SagePlots:
+Authors can use the custom `TBIL` SageMath module in SagePlots:
 
 ```xml
 <image>
@@ -81,7 +81,15 @@ Further customizations can be passed, which are passed along to the [underlying 
 
 ![image](https://github.com/user-attachments/assets/3c658c8a-63bd-48c3-8718-c1471335e779)
 
-
+## `typeset_angle`
+```python
+TBIL.typeset_angle(
+    theta,
+    latex_delimiters=False
+)
+```
+Returns a LaTeX formatted string that typesets rational expressions $\dfrac{3\pi}{2}$, rather than $\frac{3}{2}\pi$ as Sage produces. 
+ Expressions that are not fractions are not altered.  For convenience, set `latex_delimeters=True` to have the string begin and end with `$`.
 
 ## `numberline_plot`
 
@@ -134,7 +142,7 @@ TBIL.intervals_from_inequality(
 )
 ```
 
-This is a helper function, primarily used in Checkit, to generate a list of intervals where an inequality is true.  The returned list of strings is suitably formatted to use with `TBIL.numberline_from_intervals()`.  You should supply a list of `partition_points`, between which it is assumed that the truth value of the inequality is constant between.  If the inequality is undefined at any point, those should be supplied as well.  The function determines if an inequality is true on an interval by evaluating at the points in `checkpoints`; if these are not supplied, these are either the midpoint (of a finite interval) or for infinite intervals one more or less than the finite endpoint.
+This is a helper function, primarily used in Checkit, to generate a list of intervals where an inequality is true.  The returned list of strings is suitably formatted to use with `TBIL.numberline_from_intervals()`.  You should supply a list of `partition_points`, between which it is assumed that the truth value of the inequality is constant.  If the inequality is undefined at any point, those should be supplied as well.  The function determines if an inequality is true on an interval by evaluating at the points in `checkpoints`; if these are not supplied, these are either the midpoint (of a finite interval) or for infinite intervals one more or less than the finite endpoint.
 
 ## `numberline_from_intervals`
 
