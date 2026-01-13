@@ -5,8 +5,6 @@
 Follow these style suggestions while authoring all materials for the TBIL Resource Library.
 
 * In a `<definition>`, be sure to enclose the term being defined in a `<term>` tag.
-* Graphs should be produced with a `<sageplot>`, whenever possible. Note that this is likely to change in the future -- a new method of generating graphs is under development (but not yet ready) that will provide more accessibility benefits.  
-* It is also best practice to write the `<sageplot>` (or other image generating code) in a separate file, and include it into the text (this will allow you to use characters like `<`, `>`, and `&` without escaping).
 * To add instructor notes, use the following :
 
 ```xml
@@ -36,6 +34,12 @@ Follow these style suggestions while authoring all materials for the TBIL Resour
 # Math typesetting
 * For numbers with four or more digits, use `{,}` to obtain comma separators without unneeded whitespace: e.g. $1{,}000$ rather than $1,000$.
 * We generally prefer to use `\dfrac` rather than `\frac`, except possibly when doing a complex fraction like $\frac{1}{x+\frac{1}{x}}$, or when the fraction is in a subscript or superscript such as $7^{\frac{1}{2}}$
+
+# Images (including graphs)
+* Every `<image>` (which necessarily includes every graph) needs a `<description>`.  Note that if your description is multiple lines it 
+needs `<p>` tags.  You may use `<m>` and some other tags in descriptions, see [the documentation](https://pretextbook.org/doc/guide/html/topic-accessibility.html#subsec-img-desc-advice) for additional details.
+* Graphs should be produced with a `<sageplot>`, whenever possible. Note that this is likely to change in the future -- a new method of generating graphs (using PreFigure) will provide more accessibility benefits.  
+* It is also best practice to write the `<sageplot>` (or other image generating code) in a separate file, and include it into the text (this will allow you to use characters like `<`, `>`, and `&` without escaping).
 
 # SageMath Code
 
