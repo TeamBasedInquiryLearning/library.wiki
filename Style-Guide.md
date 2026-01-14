@@ -41,6 +41,10 @@ needs `<p>` tags.  You may use `<m>` and some other tags in descriptions, see [t
 * Graphs should be produced with a `<sageplot>`, whenever possible. Note that this is likely to change in the future -- a new method of generating graphs (using PreFigure) will provide more accessibility benefits.  
 * It is also best practice to write the `<sageplot>` (or other image generating code) in a separate file, and include it into the text (this will allow you to use characters like `<`, `>`, and `&` without escaping).
 
+# Interactives
+* Interactives should be done using Doenet, or for 3D interactives use Sageplots.
+* Every `<interactive>` needs a `<description>`
+
 # SageMath Code
 
 - Wherever possible, use syntax that parses as valid Python, to be kind to Python syntax highlighters. E.g. use `[1,2,3,4,5]` in place of `[1..5]`.
