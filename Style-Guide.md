@@ -37,15 +37,11 @@ Note that bare content (e.g. text not in a `<p>`) will not be displayed (but als
 * We generally prefer to use `\dfrac` rather than `\frac`, except possibly when doing a complex fraction like $\frac{1}{x+\frac{1}{x}}$, or when the fraction is in a subscript or superscript such as $7^{\frac{1}{2}}$
 
 # Images (including graphs)
-* Every `<image>` (which necessarily includes every graph) needs a `<description>`.  Note that if your description is multiple lines it 
-needs `<p>` tags.  You may use `<m>` and some other tags in descriptions, see [the documentation](https://pretextbook.org/doc/guide/html/topic-accessibility.html#subsec-img-desc-advice) for additional details.
-* Graphs should be produced with a `<sageplot>`, whenever possible. Note that this is likely to change in the future -- a new method of generating graphs (using PreFigure) will provide more accessibility benefits.  
-* It is also best practice to write the `<sageplot>` (or other image generating code) in a separate file, and include it into the text (this will allow you to use characters like `<`, `>`, and `&` without escaping).
+* Every `<image>` (which necessarily includes every graph) either needs a `<description>` or needs to be able to be explored with 
+a keyboard.  Note that if your description is multiple lines it needs `<p>` tags.  You may use `<m>` and some other tags in descriptions, see [the documentation](https://pretextbook.org/doc/guide/html/topic-accessibility.html#subsec-img-desc-advice) for additional details.
+* Graphs should be produced [Prefigure](https://prefigure.org/), and annotated so that they can be explored with a keyboard.  
+* It is also best practice to write the Prefigure (or other image generating) in a separate file, and include it into the text (this will allow you to use characters like `<`, `>`, and `&` without escaping).
 
 # Interactives
 * Interactives should be done using Doenet, or for 3D interactives use Sageplots.
 * Every `<interactive>` needs a `<description>`
-
-# SageMath Code
-
-- Wherever possible, use syntax that parses as valid Python, to be kind to Python syntax highlighters. E.g. use `[1,2,3,4,5]` in place of `[1..5]`.
