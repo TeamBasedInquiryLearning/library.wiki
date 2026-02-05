@@ -39,7 +39,7 @@ Note that bare content (e.g. text not in a `<p>`) will not be displayed (but als
 # Images (including graphs)
 * Every `<image>` (which necessarily includes every graph) either needs a `<description>` or needs to be able to be explored with 
 a keyboard.  Note that if your description is multiple lines it needs `<p>` tags.  You may use `<m>` and some other tags in descriptions, see [the documentation](https://pretextbook.org/doc/guide/html/topic-accessibility.html#subsec-img-desc-advice) for additional details.
-* Graphs should be produced [Prefigure](https://prefigure.org/), and annotated so that they can be explored with a keyboard.  
+* Graphs should be produced with [Prefigure](https://prefigure.org/), and annotated so that they can be explored with a keyboard.  
 * It is also best practice to write the Prefigure (or other image generating) in a separate file, and include it into the text (this will allow you to use characters like `<`, `>`, and `&` without escaping).
 
 # Interactives
