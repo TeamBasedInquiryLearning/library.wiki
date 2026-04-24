@@ -31,6 +31,7 @@ Note that bare content (e.g. text not in a `<p>`) will not be displayed (but als
 
 * If you want to use a table within an `<answer>` or something else that only appears in the instructor version, use a bare `<tabular>` without a `<table>` to prevent it from being numbered.  Otherwise in the student version, the numbers will appear to jump.
 * You can also use a bare `<tabular>` in an activity to prevent the table from being numbered. Probably the only reason you would want it numbered is so you can reference it elsewhere.
+* Be sure to use `<q>` instead of quotation marks, which render poorly in LaTeX (and thus our print books).
 
 # Math typesetting
 * For numbers with four or more digits, use `{,}` to obtain comma separators without unneeded whitespace: e.g. $1{,}000$ rather than $1,000$.
